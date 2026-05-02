@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="big-5">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>海廢重生：基隆八斗子漁網回收計畫</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap');
+        body { font-family: 'Noto Sans TC', sans-serif; scroll-behavior: smooth; }
+        .hero-badouzi { 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1502933691298-84fc14542831?auto=format&fit=crop&q=80&w=1600'); 
+            background-size: cover; 
+            background-position: center; 
+        }
+        .fade-in { opacity: 0; transform: translateY(20px); transition: all 0.8s ease-out; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        /* 漫畫氣泡框樣式 */
+        .comic-bubble {
+            position: relative;
+            background: #fff;
+            border-radius: .4em;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            text-align: center;
+        }
+        .comic-bubble:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border: 10px solid transparent;
+            border-top-color: #fff;
+            border-bottom: 0;
+            margin-left: -10px;
+            margin-bottom: -10px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="text-2xl font-bold text-blue-800">八斗子<span class="text-emerald-600">海廢重生</span></div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#local" class="hover:text-blue-600 transition">在地實績</a>
+                <a href="#process" class="hover:text-blue-600 transition">漫畫故事</a>
+                <a href="#products" class="hover:text-blue-600 transition">重生應用</a>
+                <a href="#join" class="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">支持計畫</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-badouzi h-[80vh] flex items-center justify-center text-white">
+        <div class="text-center px-4">
+            <span class="bg-blue-600 text-sm font-bold px-4 py-1 rounded-full mb-4 inline-block uppercase tracking-widest">基隆八斗子示範港</span>
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">從八斗子出發，讓海洋再次湛藍</h1>
+            <p class="text-lg md:text-xl mb-10 max-w-2xl mx-auto font-light leading-relaxed">
+                結合「向海致敬」計畫，我們在八斗子建立全台領先的漁網回收體系。透過地方漁會與再生技術，讓廢棄網具不再是海龜的殺手。
+            </p>
+            <a href="#local" class="bg-white text-blue-900 px-8 py-3 rounded-full text-lg hover:bg-blue-50 transition font-bold shadow-lg">了解在地行動</a>
+        </div>
+    </section>
+
+    <section id="local" class="py-20 max-w-7xl mx-auto px-4">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="fade-in">
+                <h2 class="text-3xl font-bold text-slate-900 mb-6 border-l-8 border-blue-600 pl-4">八斗子漁港：海廢回收的心臟</h2>
+                <p class="text-slate-600 mb-4 leading-relaxed">
+                    作為基隆最大的漁港，八斗子率先劃設**廢棄漁網暫置場**，有效解決漁民長期以來「廢網無處去」的痛點。
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <i class="fas fa-check-circle text-emerald-500 mt-1 mr-3"></i>
+                        <span><strong>獎勵機制：</strong> 與基隆區漁會合作，提供民生物資兌換獎勵漁民帶回廢網。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-check-circle text-emerald-500 mt-1 mr-3"></i>
+                        <span><strong>精準分類：</strong> 現場宣導教育，將尼龍 (Nylon) 與聚乙烯 (PE) 網具從源頭拆解分選。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-check-circle text-emerald-500 mt-1 mr-3"></i>
+                        <span><strong>湛藍合作：</strong> 攜手湛藍海洋聯盟，運用科技清理港內漂浮垃圾與殘網。</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="rounded-3xl overflow-hidden shadow-2xl fade-in">
+                <img src="https://images.unsplash.com/photo-1544551763-47a0159f9234?auto=format&fit=crop&q=80&w=1000" alt="海洋保育">
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-blue-900 py-16 text-white text-center">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="fade-in">
+                <div class="text-4xl font-bold mb-2">64萬噸</div>
+                <div class="text-blue-200 text-sm">全球年均海廢網重量</div>
+            </div>
+            <div class="fade-in">
+                <div class="text-4xl font-bold mb-2">100%</div>
+                <div class="text-blue-200 text-sm">尼龍回收再利用率</div>
+            </div>
+            <div class="fade-in">
+                <div class="text-4xl font-bold mb-2">10萬+</div>
+                <div class="text-blue-200 text-sm">受益海洋生物數量</div>
+            </div>
+            <div class="fade-in">
+                <div class="text-4xl font-bold mb-2">第一首選</div>
+                <div class="text-blue-200 text-sm">八斗子綠色示範港</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-16 text-slate-900">資源循環：從「鬼網」到「新時尚」— 我們的漫畫故事！</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="comic-panel fade-in p-4 bg-yellow-50 rounded-lg shadow-md border-2 border-yellow-300">
+                    <img src="https://images.unsplash.com/photo-1547477169-d3e9c1b7e408?auto=format&fit=crop&q=80&w=400&h=250" alt="廢棄漁網纏繞" class="rounded-md w-full h-auto object-cover mb-4 border-2 border-yellow-400">
+                    <div class="comic-bubble bg-white">
+                        <h3 class="font-bold text-lg text-red-700 mb-1">嗚... 海底怎麼這麼多「鬼網」？！</h3>
+                        <p class="text-sm text-slate-600">可憐的海龜被廢棄漁網纏住，海洋生態危機四伏！</p>
+                    </div>
+                </div>
+
+                <div class="comic-panel fade-in p-4 bg-blue-50 rounded-lg shadow-md border-2 border-blue-300">
+                    <img src="https://images.unsplash.com/photo-1577908953920-d667c48f8c7b?auto=format&fit=crop&q=80&w=400&h=250" alt="漁民回收漁網" class="rounded-md w-full h-auto object-cover mb-4 border-2 border-blue-400">
+                    <div class="comic-bubble bg-white">
+                        <h3 class="font-bold text-lg text-blue-700 mb-1">別怕！八斗子漁民來了！</h3>
+                        <p class="text-sm text-slate-600">在八斗子，漁民們將廢網帶回港口，換取獎勵！</p>
+                    </div>
+                </div>
+
+                <div class="comic-panel fade-in p-4 bg-emerald-50 rounded-lg shadow-md border-2 border-emerald-300">
+                    <img src="https://images.unsplash.com/photo-1606707328608-f4632a9e3e7f?auto=format&fit=crop&q=80&w=400&h=250" alt="再生工廠作業" class="rounded-md w-full h-auto object-cover mb-4 border-2 border-emerald-400">
+                    <div class="comic-bubble bg-white">
+                        <h3 class="font-bold text-lg text-emerald-700 mb-1">嗶！鬼網大變身！</h3>
+                        <p class="text-sm text-slate-600">經過清洗、分類、造粒，廢網變成閃亮亮的再生塑膠粒！</p>
+                    </div>
+                </div>
+
+                <div class="comic-panel fade-in p-4 bg-purple-50 rounded-lg shadow-md border-2 border-purple-300">
+                    <img src="https://images.unsplash.com/photo-1558299831-bfd8a4f91d0f?auto=format&fit=crop&q=80&w=400&h=250" alt="時尚再生產品" class="rounded-md w-full h-auto object-cover mb-4 border-2 border-purple-400">
+                    <div class="comic-bubble bg-white">
+                        <h3 class="font-bold text-lg text-purple-700 mb-1">哇！變成時尚單品了！</h3>
+                        <p class="text-sm text-slate-600">看！機能服飾、眼鏡框，海廢也能變身環保新時尚！</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-24 max-w-7xl mx-auto px-4 bg-slate-100 mt-12 rounded-xl shadow-inner">
+        <div class="text-center mb-16 fade-in">
+            <h2 class="text-3xl font-bold mb-4 text-slate-900">再生美學：永續生活新選擇</h2>
+            <p class="text-slate-600">每一件產品，都是對海洋的承諾。</p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="group overflow-hidden rounded-2xl bg-white shadow-md fade-in">
+                <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&q=80&w=800" class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="p-6">
+                    <h3 class="font-bold text-lg mb-2">永續太陽眼鏡</h3>
+                    <p class="text-slate-500 text-sm">200% 回收漁網</p>
+                </div>
+            </div>
+            <div class="group overflow-hidden rounded-2xl bg-white shadow-md fade-in">
+                <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&q=80&w=800" class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="p-6">
+                    <h3 class="font-bold text-lg mb-2">機能運動服</h3>
+                    <p class="text-slate-500 text-sm">高彈性再生纖維，提供優異的吸濕排汗效果。</p>
+                </div>
+            </div>
+            <div class="group overflow-hidden rounded-2xl bg-white shadow-md fade-in">
+                <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?auto=format&fit=crop&q=80&w=800" class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="p-6">
+                    <h3 class="font-bold text-lg mb-2">環保人體工學椅</h3>
+                    <p class="text-slate-500 text-sm">每張椅子減少了 2 公斤的海廢塑料。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-400 py-12 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <p class="mb-4">基隆市政府環保局 × 八斗子漁港再生計畫 合作推廣</p>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="hover:text-white transition">隱私權政策</a>
+                <a href="#" class="hover:text-white transition">基隆區漁會連結</a>
+                <a href="#" class="hover:text-white transition">回收點查詢</a>
+            </div>
+            <p class="text-xs">本網頁使用傳統 Big-5 編碼 (繁體中文)，專為台灣在地系統優化。</p>
+            <p class="text-xs mt-2">&copy; 2026 NETREBORN. 基隆海廢循環專案.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 滾動觀察器
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
